@@ -1,0 +1,110 @@
+body{
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-top: 10px;
+}
+
+ .triplink{
+text-decoration: none;
+font-size: 18px !important;
+font-weight: 600 !important;
+color: blueviolet !important;
+}
+.flightlogo{
+  font-size: 20px;
+  color: blueviolet;
+}
+
+.tripcards-main{
+  background-color: #f5f7fa;
+}
+.head{
+  display: flex;
+  justify-content: space-between;
+}
+
+.head h2{
+  font-size: 22px;
+  font-weight: 500;
+  color: black;
+}
+
+.head button{
+  border: none;
+  background-color: blueviolet;
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+.cards-trip{
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.cards-trip img{
+  width: 100%;
+border-top-right-radius: 10px;  
+border-top-left-radius: 10px;
+}
+
+.buttons-div{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+}
+
+.buttons-div button{
+  font-size: .8rem;
+  font-weight: 400;
+  border: none;
+  border-radius: 8px;
+  padding: 4px 13px;
+
+}
+.cards-trip .details{
+  padding: 15px;
+}
+.orange{
+  background-color: rgb(234, 118, 76) !important;
+  color: white;
+}
+.red{
+  background-color: red !important;
+  color: white;
+}
+.details p{
+  font-size: 16px;
+  color: black;
+  margin-bottom: 0;
+  font-weight: 600;
+
+}
+.details span {
+  font-size: 13px;
+ color: gray;
+ margin-bottom: .5rem;
+ font-weight: 400;
+}
+
+.menulist-p{
+  font-size: 16px;
+  font-weight: 400;
+
+}
+
+.date{
+  position: absolute;
+  bottom: 2px;
+  left: 8px;
+  color: white;
+  font-size: 12px;
+}
+.form-inp{
+  display: flex;
+  flex-flow: column;
+}
